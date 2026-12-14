@@ -100,7 +100,7 @@ abstract class RawDrupalContext extends NuvoleRawDrupalContext {
       // Extract the major version from VERSION.
       $version_parts = explode('.', $version);
       if (is_numeric($version_parts[0])) {
-        static::$coreVersion = (integer) $version_parts[0] < 8 ? $version_parts[0] : 8;
+        static::$coreVersion = (int) $version_parts[0] < 8 ? $version_parts[0] : 8;
       }
       else {
         throw new BootstrapException(sprintf('Unable to extract major Drupal core version from version string %s.', $version));
