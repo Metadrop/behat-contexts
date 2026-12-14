@@ -224,7 +224,7 @@ class LogsContext extends RawDrupalContext {
         'Link',
         'Details',
         'Total Messages',
-      ]);
+      ], ',', '"', '\\');
 
       $i = 1;
       $levels = RfcLogLevel::getLevels();
@@ -249,7 +249,7 @@ class LogsContext extends RawDrupalContext {
           $link,
           $event_url,
           $count,
-        ]);
+        ], ',', '"', '\\');
         $i++;
 
       }
